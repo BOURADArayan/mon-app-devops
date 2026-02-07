@@ -1,0 +1,12 @@
+{
+  "name": "mon-app-devops",
+  "version": "1.0.0",
+  "description": "Application DevOps simple",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
